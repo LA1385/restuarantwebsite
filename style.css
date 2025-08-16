@@ -1,0 +1,200 @@
+@import url('https://fonts.googleapis.com/css2?family=Edu+QLD+Hand:wght@500&family=Lobster&family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+body{
+    margin:0;
+    font-family:lobster two;
+}
+/*header aspect*/
+header{
+    margin-top: 0 !important;
+    background-image: url('vegetable.jpeg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 500px;
+    width: 100%;
+    opacity: 1;
+}
+/* The mini nav area*/
+.mini-nav{
+    margin-top: 0px;
+    font-size: 20px;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 50px;
+}
+.mini-nav article{
+    margin-top: 25px;
+    display: flex;
+    align-items: center;
+    color: black;
+}
+article a{
+    color: black;
+    text-decoration: none;
+}
+article a:hover{
+    color: white;
+}
+article li{
+    list-style: none;
+}
+/* The logo area*/
+.logo{
+    padding:30px;
+    padding-top: 50px;
+    text-align: center;
+    color: white;
+    font-size: 30px;
+}
+.logo span{
+    font-size: 70px;
+    padding: 10px;
+    border-radius:50%;
+    background-color: rgb(22, 21, 21);
+    color: white;
+}
+
+main {
+    background-color:rgb(243, 235, 235);
+}
+
+/* Other sections*/
+.product-area{
+    width: 100%;
+    background-color: rgb(243, 235, 235);
+    display: flex;
+    border-top-left-radius: 10px 20px;
+    border-top-right-radius: 10px 20px;
+    margin-bottom: 0;
+}
+
+/*PRODUCT SEARCH AREA*/
+.product-search{
+    margin-left: 30px;
+    width: 350px;
+    padding-top: 30px;
+    padding-left: 20px;
+    font-size: 20px;
+    color: rgb(59, 55, 55);
+}
+.product-search input{
+    margin-left: 20px;
+    font-size: 15px;
+    color: rgb(102, 96, 96);
+    margin-bottom: 30px;
+    border: none;
+    outline: none;
+    border-radius: 12px;
+    padding: 10px;
+}
+.product-area .product-search li a{
+    color: rgb(78, 75, 75);
+    font-weight: bold;
+}
+/*middle area*/
+.middle-area{
+    display: block;
+    width: 600px;
+}
+/* Management area*/
+article .management{
+    margin-top: 20px;
+    width: 550px;
+    display: flex;
+    background-color: white;
+    padding:2px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+section .management button{
+    height: 40px;
+    width: 100%;
+    border-radius: 10px;
+    background-color: white;
+    border: none;
+}
+section .middle-area .management button a{
+    text-decoration: none;
+    color: rgb(100, 86, 86);
+    font-size: 15px;
+    font-weight: bolder;
+}
+section .middle-area .delivery-address{
+    height: 30px;
+    width: 550px;
+    background-color: rgb(134, 126, 126);
+    color: black;
+    padding: 10px;
+    border-radius: 10px;
+}
+section .middle-area .delivery-address input{
+    height: 25px;
+    background-color:rgb(134, 126, 126);
+    width: 500px;
+    outline: none;
+    border: none;
+    font-size: 15px;
+    border-radius: 10px;
+}
+section .middle-area .delivery-address input::placeholder{
+    color: black;
+}
+/*PRODUCT AREA*/
+section .product-bowls li{
+    width: 130px;
+    background-color: white;
+    padding: 10px;
+    margin: 3px;
+    border-radius: 10px;
+}
+section .product-bowls img{
+    height: 120px;
+    width: 120px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+section .product-bowls li a{
+    font-weight: bold;
+    font-size: 18px;
+}
+section .product-bowls li a:hover{
+    color: rgb(167, 160, 160);
+    cursor: pointer;
+}
+/*order details area*/
+.product area .order-details{
+    background-color: white;
+    width: 500px;
+}
+section .order-details h2{
+    margin-bottom: 10px;
+    margin-left: 30px;
+}
+section .order-details .item{
+    height: 380px;
+    width: 350px;
+    border: 2px solid rgb(138, 131, 131);
+    margin-left: 30px;
+    margin-right: 20px;
+    border-radius: 10px;
+    background-image: url('plate2.jfif');
+    background-size: cover;
+    background-position: center;
+}
+
+hr{
+    width: 90%;
+    height: 2px;
+    background-color: rgb(90, 84, 84);
+    border: none;
+}
+/*footer area*/
+body .footer{
+    background-color:rgb(243, 235, 235);
+    padding-left: 40px;
+    font-size: 20px;
+    font-weight: bold;
+
+}
+ hr{
+    background-color: red;
+}
